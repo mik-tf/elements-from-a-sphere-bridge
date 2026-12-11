@@ -18,7 +18,7 @@ date_footer: "YYYY-MM-DD"
 header_title: "The Elements Read from a Sphere"
 ---
 
-*Version 1.0, 2026-12-11. This text is licensed under CC BY 4.0.*
+*Version 1.0.1, 2026-12-11. This text is licensed under CC BY 4.0.*
 
 **Abstract.** This Ontological Bridge Essay reads three papers on the $n+l$ (Madelung) filling rule as one picture: the order in which atomic subshells fill, read from harmonic modes on a round four-sphere. Part A is the mathematical floor, and states only what those papers prove: that the Demkov-Ostrovsky model is exactly the circle-invariant conformal Laplacian of the round $S^4$, with the nucleus and infinity as its two poles and Kelvin inversion as the reflection that swaps them; that inside each $n+l$ group a first-order perturbation orders the levels lower $n$ first; and that in the Thomas-Fermi atom the Madelung order is exact through $n+l=10$ and first breaks by a single transposition near $Z\approx 310$. It also states plainly what is not claimed, beginning with real atoms. Part B is an interpretation in the frame of ontological mathematics as set out in *The God Series*; it is argued, not proved, and none of it follows from the theorems.
 
