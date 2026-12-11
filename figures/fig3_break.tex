@@ -1,0 +1,37 @@
+\documentclass[10pt,border=2pt]{standalone}
+\input{style.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[-{Stealth[length=6pt]}, line width=0.9pt] (300,520) -- (1267.0,520);
+\node at (1287.0,520) {\footnotesize $Z$};
+\draw[line width=0.5pt] (300.0,513) -- (300.0,527);
+\node at (300.0,548) {\scriptsize $230$};
+\draw[line width=0.5pt] (405.0,513) -- (405.0,527);
+\node at (405.0,548) {\scriptsize $240$};
+\draw[line width=0.5pt] (510.0,513) -- (510.0,527);
+\node at (510.0,548) {\scriptsize $250$};
+\draw[line width=0.5pt] (615.0,513) -- (615.0,527);
+\node at (615.0,548) {\scriptsize $260$};
+\draw[line width=0.5pt] (720.0,513) -- (720.0,527);
+\node at (720.0,548) {\scriptsize $270$};
+\draw[line width=0.5pt] (825.0,513) -- (825.0,527);
+\node at (825.0,548) {\scriptsize $280$};
+\draw[line width=0.5pt] (930.0,513) -- (930.0,527);
+\node at (930.0,548) {\scriptsize $290$};
+\draw[line width=0.5pt] (1035.0,513) -- (1035.0,527);
+\node at (1035.0,548) {\scriptsize $300$};
+\draw[line width=0.5pt] (1140.0,513) -- (1140.0,527);
+\node at (1140.0,548) {\scriptsize $310$};
+\draw[line width=0.5pt] (1245.0,513) -- (1245.0,527);
+\node at (1245.0,548) {\scriptsize $320$};
+\draw[navy, line width=1.4pt] (370.2,520) -- (370.2,420);
+\node at (370.2,386) {\scriptsize\shortstack{$10s$\\$[236.65,236.73]$}};
+\draw[rust, line width=1.4pt] (1130.1,520) -- (1130.1,420);
+\node[anchor=east, text=rust] at (1122.1,404) {\scriptsize\shortstack[r]{$7h$ $(N=12)$\\$[309.01,309.11]$}};
+\draw[navy, line width=1.4pt] (1169.5,520) -- (1169.5,310);
+\node[text=navy] at (1169.5,276) {\scriptsize\shortstack{$11s$ $(N=11)$\\$[312.76,312.86]$}};
+\draw[{Stealth[length=4pt]}-{Stealth[length=4pt]}, rust, line width=0.9pt] (1130.1,578) -- (1169.5,578);
+\node[text=rust] at (1149.4,622) {\scriptsize\shortstack{the first and only\\inversion below $8g$}};
+\node[card, draw=moss, inner sep=4pt] at (562.5,622) {\scriptsize all 30 levels with $N\le 10$ in exact Madelung order};
+\end{tikzpicture}
+\end{document}

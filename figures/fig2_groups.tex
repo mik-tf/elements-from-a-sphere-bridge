@@ -1,0 +1,61 @@
+\documentclass[10pt,border=2pt]{standalone}
+\input{style.tex}
+\begin{document}
+\begin{tikzpicture}
+\node at (300,230) {\scriptsize\bfseries $N=n+l$};
+\node[anchor=west] at (370,230) {\scriptsize\bfseries group size $\lfloor (N+1)/2\rfloor^2$};
+\node[anchor=west] at (870,230) {\scriptsize\bfseries levels};
+\node at (1105,230) {\scriptsize\bfseries Kelvin};
+\node at (1210,230) {\scriptsize\bfseries H shell};
+\draw[axis, line width=0.7pt] (360,258) -- (360,654);
+\node at (300,290) {\scriptsize $1$};
+\fill[softblue] (361,274) rectangle (385,306);
+\node[anchor=west] at (397,290) {\scriptsize $1$};
+\node[anchor=west] at (870,290) {\scriptsize 1s};
+\node at (1105,290) {\scriptsize $+$};
+\node at (1210,290) {\scriptsize $n=1$};
+\node at (300,337) {\scriptsize $2$};
+\fill[softorange] (361,321) rectangle (385,353);
+\node[anchor=west] at (397,337) {\scriptsize $1$};
+\node[anchor=west] at (870,337) {\scriptsize 2s};
+\node at (1105,337) {\scriptsize $-$};
+\node at (1210,337) {\scriptsize $n=1$};
+\node at (300,384) {\scriptsize $3$};
+\fill[softblue] (361,368) rectangle (460,400);
+\node[anchor=west] at (472,384) {\scriptsize $4$};
+\node[anchor=west] at (870,384) {\scriptsize 2p 3s};
+\node at (1105,384) {\scriptsize $+$};
+\node at (1210,384) {\scriptsize $n=2$};
+\node at (300,431) {\scriptsize $4$};
+\fill[softorange] (361,415) rectangle (460,447);
+\node[anchor=west] at (472,431) {\scriptsize $4$};
+\node[anchor=west] at (870,431) {\scriptsize 3p 4s};
+\node at (1105,431) {\scriptsize $-$};
+\node at (1210,431) {\scriptsize $n=2$};
+\node at (300,478) {\scriptsize $5$};
+\fill[softblue] (361,462) rectangle (585,494);
+\node[anchor=west] at (597,478) {\scriptsize $9$};
+\node[anchor=west] at (870,478) {\scriptsize 3d 4p 5s};
+\node at (1105,478) {\scriptsize $+$};
+\node at (1210,478) {\scriptsize $n=3$};
+\node at (300,525) {\scriptsize $6$};
+\fill[softorange] (361,509) rectangle (585,541);
+\node[anchor=west] at (597,525) {\scriptsize $9$};
+\node[anchor=west] at (870,525) {\scriptsize 4d 5p 6s};
+\node at (1105,525) {\scriptsize $-$};
+\node at (1210,525) {\scriptsize $n=3$};
+\node at (300,572) {\scriptsize $7$};
+\fill[softblue] (361,556) rectangle (760,588);
+\node[anchor=west] at (772,572) {\scriptsize $16$};
+\node[anchor=west] at (870,572) {\scriptsize 4f 5d 6p 7s};
+\node at (1105,572) {\scriptsize $+$};
+\node at (1210,572) {\scriptsize $n=4$};
+\node at (300,619) {\scriptsize $8$};
+\fill[softorange] (361,603) rectangle (760,635);
+\node[anchor=west] at (772,619) {\scriptsize $16$};
+\node[anchor=west] at (870,619) {\scriptsize 5f 6d 7p 8s};
+\node at (1105,619) {\scriptsize $-$};
+\node at (1210,619) {\scriptsize $n=4$};
+\node at (755,692) {\scriptsize blue: Kelvin even, $(-1)^{N-1}=+1$; \quad orange: Kelvin odd. \quad Each hydrogen shell appears twice.};
+\end{tikzpicture}
+\end{document}

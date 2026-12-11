@@ -1,0 +1,25 @@
+\documentclass[10pt,border=2pt]{standalone}
+\input{style.tex}
+\begin{document}
+\begin{tikzpicture}
+\draw[draw=navy, line width=1.1pt, fill=softblue!8] (700,450) circle (190);
+\fill[navy!12, fill opacity=0.85] (700,450) -- (700,545) arc [start angle=90, end angle=35, radius=95] -- cycle;
+\draw[rust, line width=0.8pt, dashed, opacity=0.45] (890,450) arc [start angle=0, end angle=180, x radius=190, y radius=40];
+\draw[rust, line width=1.1pt, dashed] (890,450) arc [start angle=0, end angle=-180, x radius=190, y radius=40];
+\draw[draw=navy!75, line width=1pt] (700,260) -- (700,640);
+\draw[draw=navy!75, line width=1pt] (700,450) -- (855.6,559.0);
+\draw[draw=navy, line width=1.1pt] (700,545) arc [start angle=90, end angle=35, radius=95];
+\node[text=navy] at (731,514) {\footnotesize $\theta$};
+\node[dot] at (700,450) {};
+\node[dot] at (700,260) {};
+\node[dot] at (700,640) {};
+\node[dot] at (855.6,559.0) {};
+\node at (700,226) {\footnotesize $P_\infty$ (infinity, $r=\infty$)};
+\node at (700,676) {\footnotesize $P_0$ (nucleus, $r=0$)};
+\node[text=navy, fill=softblue!8, inner sep=2pt] at (700,355) {\footnotesize $S^4$, modulo the\\\footnotesize KS circle $T$};
+\node[anchor=west, text=rust] at (918,446) {\footnotesize\shortstack[l]{equator $t=0$:\\the Kelvin sphere $r=R$}};
+\node[anchor=west, text=navy] at (877.6,567.0) {\footnotesize $\cos\theta=\frac{R-r}{R+r}$};
+\draw[{Stealth[length=5.5pt]}-{Stealth[length=5.5pt]}, rust, line width=1.1pt] (475,305) .. controls (408,390) and (408,510) .. (475,595);
+\node[anchor=east, text=rust] at (406,450) {\footnotesize\shortstack[r]{Kelvin\\inversion:\\swaps the\\two poles}};
+\end{tikzpicture}
+\end{document}
